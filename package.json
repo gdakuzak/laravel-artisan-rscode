@@ -1,16 +1,16 @@
 {
-  "name": "laravel-artisan",
-  "displayName": "Laravel Artisan",
+  "name": "laravel-artisan-fork",
+  "displayName": "Laravel Artisan (Fork)",
   "description": "Run Laravel Artisan commands within Visual Studio Code",
   "icon": "images/icon.png",
   "version": "0.0.32",
-  "publisher": "ryannaddy",
+  "publisher": "gdakuzak",
   "repository": {
     "type": "git",
-    "url": "https://github.com/TheColorRed/vscode-laravel-artisan"
+    "url": "https://github.com/gdakuzak/vscode-laravel-artisan"
   },
   "bugs": {
-    "url": "https://github.com/TheColorRed/vscode-laravel-artisan/issues"
+    "url": "https://github.com/gdakuzak/vscode-laravel-artisan/issues"
   },
   "engines": {
     "vscode": "^1.23.0"

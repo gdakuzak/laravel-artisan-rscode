@@ -1,5 +1,7 @@
 # Laravel Artisan
 
+> Fork of [TheColorRed/vscode-laravel-artisan](https://github.com/TheColorRed/vscode-laravel-artisan) by Ryan Naddy, MIT licensed.
+
 Run Laravel Artisan commands from within Visual Studio Code.
 
 ## Features
