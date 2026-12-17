@@ -1,6 +1,6 @@
 {
-  "name": "laravel-artisan-fork",
-  "displayName": "Laravel Artisan (Fork)",
+  "name": "laravel-artisan-rscode",
+  "displayName": "Laravel Artisan (RSCode)",
   "description": "Run Laravel Artisan commands within Visual Studio Code",
   "icon": "images/icon.png",
   "version": "0.0.32",
