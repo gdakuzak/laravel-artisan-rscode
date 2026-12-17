@@ -7,10 +7,10 @@
   "publisher": "gdakuzak",
   "repository": {
     "type": "git",
-    "url": "https://github.com/gdakuzak/vscode-laravel-artisan"
+    "url": "https://github.com/gdakuzak/laravel-artisan-rscode"
   },
   "bugs": {
-    "url": "https://github.com/gdakuzak/vscode-laravel-artisan/issues"
+    "url": "https://github.com/gdakuzak/laravel-artisan-rscode/issues"
   },
   "engines": {
     "vscode": "^1.23.0"
