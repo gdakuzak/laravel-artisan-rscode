@@ -1,6 +1,7 @@
 # Laravel Artisan
 
 > Fork of [TheColorRed/vscode-laravel-artisan](https://github.com/TheColorRed/vscode-laravel-artisan) by Ryan Naddy, MIT licensed.
+> This fork is published on Open VSX for RSCode and other VS Code–compatible editors. Compared to the original, the only changes are the extension name/publisher, the added MIT `LICENSE` file and this notice. It is not the original extension and is not affiliated with its author.
 
 Run Laravel Artisan commands from within Visual Studio Code.
 
